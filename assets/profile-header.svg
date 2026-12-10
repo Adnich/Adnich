@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title">
+  <title id="title">Adna Kargić · Software Engineering Portfolio</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#11251f"/>
+      <stop offset="1" stop-color="#1e3830"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0v23" fill="none" stroke="#e0e8d3" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="edge"><rect x="1" y="1" width="1118" height="246" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#background)" d="M0 0h1120v248H0z"/>
+    <path fill="url(#grid)" d="M708 0h412v248H708z"/>
+    <circle cx="991" cy="126" r="99" fill="none" stroke="#b8c9b3" stroke-opacity=".37"/>
+    <circle cx="991" cy="126" r="68" fill="none" stroke="#b8c9b3" stroke-opacity=".37"/>
+    <path d="M755 177h83l45-51h115l49-49h73M850 248v-34l37-37h104l53-51h76" fill="none" stroke="#b8c9b3" stroke-opacity=".58" stroke-width="1.4"/>
+    <path d="M755 77h86l43 49h107" fill="none" stroke="#e5a66e" stroke-width="2"/>
+    <circle cx="755" cy="77" r="4" fill="#e5a66e"/>
+    <circle cx="991" cy="126" r="8" fill="#e5a66e"/>
+    <circle cx="1044" cy="126" r="4" fill="#b8c9b3"/>
+    <path d="M58 48h32" stroke="#e5a66e" stroke-width="2"/>
+    <text x="58" y="135" font-family="Georgia, serif" font-size="81" fill="#fcf3e5">Adna Kargić</text>
+    <text x="61" y="182" font-family="Arial, sans-serif" font-size="22" letter-spacing="1.6" fill="#d9e4d4">SOFTWARE ENGINEERING PORTFOLIO</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="246" rx="17" fill="none" stroke="#82978a" stroke-opacity=".75"/>
+</svg>
